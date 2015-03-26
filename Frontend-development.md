@@ -1,3 +1,11 @@
+## Running the server
+
+To run the server, execute the following command from inside the project's root folder:
+
+    sh runserver.sh
+
+## Working on code
+
 The main site's code is in the 'webapp' directory. All static assets are in a directory called `static, what a surprise. You probably don't want to edit anything in the `js` folder, but rather, make changes in the `jssrc` folder. It contains all our javascript source files. They'll be processed by the build script, which you can run by executing the following command:
 
     gulp javascript
