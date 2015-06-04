@@ -12,7 +12,7 @@ Here's what you need to get started. If this list looks daunting, don't worry. I
   10. Now, from within the repository's root directory, run `pip install -r requirements.txt`, and let that run.
   11. Set up an .env file with the necessary options. Se the [Creating Your `.env` File](#setupenv) section.
 
-## Creating Your `.env` File <a name="setupenv" href="#setupenv">
+## Creating Your `.env` File <a name="setupenv" href="#setupenv">:link:</a>
 
 A .env file contains configuration options that will be available to the server. It is set to be ignored by git in the `.gitignore` file, because it contains some sensitive data, and data that will depend on your local setup.
 
