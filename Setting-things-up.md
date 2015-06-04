@@ -12,7 +12,29 @@ Here's what you need to get started. If this list looks daunting, don't worry. I
   10. Now, from within the repository's root directory, run `pip install -r requirements.txt`, and let that run.
   11. Set up an .env file with the necessary options. Se the [Creating Your `.env` File](#setupenv) section.
 
-## Frontend developer setup
+## Creating Your `.env` File <a name="setupenv" href="#setupenv">
+
+A .env file contains configuration options that will be available to the server. It is set to be ignored by git in the `.gitignore` file, because it contains some sensitive data, and data that will depend on your local setup.
+
+Create a file in the root of this repository called `.env.`
+Copy the following block of text into that file, and replace anything between < and >, including the signs themselves with your own values.
+
+    PORT=8080
+    DEBUG=1
+    SECRET_KEY=<Some random string>
+    REDISTOGO_URL=redis://@localhost:6379/0
+
+    FACEBOOK_CONSUMER_KEY=<a Facebook app ID>
+    FACEBOOK_CONSUMER_SECRET=<a Facebook app secret>
+
+    GOOGLE_CONSUMER_KEY=<A Google client ID>
+    GOOGLE_CONSUMER_SECRET=<A Google client secret>
+
+    PODATO_WEB_CLIENT_SECRET=<Some random string>
+
+You can just enter something random for the FACEBOOK_CONSUMER_KEY and FACEBOOK_CONSUMER_SECRET if you don't intend to log in with Facebook during development. The same goes for the Google credentials.
+
+## Frontend developer setup <a name="frontend-setup" href="#frontend-setup">:link:</a>
 
 To work on the frontend, you'll also need to have Node.js installed. Then, from the repository's root folder run `npm install` to install dependencies.
 
