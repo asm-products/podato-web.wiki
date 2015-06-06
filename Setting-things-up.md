@@ -11,6 +11,7 @@ Here's what you need to get started. If this list looks daunting, don't worry. I
   9. If you followed steps 4 and 5, you can now easily create a virtual environment for this project by running `mkvirtualenv podato-web`. You can replace podato-web with any other name you like. Then, to enter the newly created environment, run `workon podato-web`.
   10. Now, from within the repository's root directory, run `pip install -r requirements.txt`, and let that run.
   11. Set up an .env file with the necessary options. Se the [Creating Your `.env` File](#setup-env) section.
+  12. Start the server by running `foreman start`.
 
 ## Creating Your `.env` File <a name="setup-env" href="#setup-env">:link:</a>
 
