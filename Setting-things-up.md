@@ -12,9 +12,31 @@ Here's what you need to get started. If this list looks daunting, don't worry. I
   10. Now, from within the repository's root directory, run `pip install -r requirements.txt`, and let that run.
   11. Set up an .env file with the necessary options. Se the [Creating Your `.env` File](#setup-env) section.
 
-## Creating Your `.env` File 
+## Creating Your `.env` File <a name="setup-env" href="#setup-env">:link:</a>
 
-## Frontend developer setup
+A `.env` file contains variables that will be made available to the server as environment variables when the server starts. This file is kept out of the repository using `.gitignore`, because it contains sensitive data. Copy The following content into a new file called `.env`:
+
+    PORT=8080
+    DEBUG=1
+    SECRET_KEY=a_random_string
+    REDISTOGO_URL=redis://@localhost:6379/
+
+    FACEBOOK_CONSUMER_KEY=a_facebook_app_id
+    FACEBOOK_CONSUMER_SECRET=a_facebook_app_secret
+
+    GOOGLE_CONSUMER_KEY=a_google_client_id
+    GOOGLE_CONSUMER_SECRET=a_google_client_secret
+
+    PODATO_WEB_CLIENT_SECRET=a_random_string
+
+
+PORT is the port on which you want the server to listen. Theres some code that assumes the port to be 8080 on localhost.
+
+SECRET_KEY and PODATO_WEB_CLIENT_SECRET should just be random strings. For local development, you could just leave the default value there.
+
+FACEBOOK_CONSUMER_KEY and FACEBOOK_CONSUMER_SECRET contain facebook app credentials. The same goes for the GOOGLE variables. You can just leave them as-is if you don't intend to log in using ths service during development, but they must be present.
+
+## Frontend developer setup <a name="frontend-setup" href="#frontend-setup">:link:</a>
 
 To work on the frontend, you'll also need to have Node.js installed. Then, from the repository's root folder run `npm install` to install dependencies.
 
