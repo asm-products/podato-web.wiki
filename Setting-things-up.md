@@ -8,7 +8,7 @@ Here's what you need to get started. If this list looks daunting, don't worry. I
   6. Install [MongoDB](http://docs.mongodb.org/manual/installation/). OSX users, see the [OSX protip section](#osx-protip) for a handy way to make this step and the next one a lot easier. It also makes running MongoDB and redis easier.
   7. Install [Redis](http://redis.io/topics/quickstart)
   8. Using git, clone (a fork of) this repo to your local machine.
-  9. If you followed steps 4 and 5, you can now easily create a virtual environment for this project by running `mkvirtualenv podato-web`. You can replace podato-web with any other name you like.
+  9. If you followed steps 4 and 5, you can now easily create a virtual environment for this project by running `mkvirtualenv podato-web`. You can replace podato-web with any other name you like. Then, to enter the newly created environment, run `workon podato-web`.
   10. Now, from within the repository's root directory, run `pip install -r requirements.txt`, and let that run.
   11. Set up an .env file with the necessary options. Se the [Creating Your `.env` File](#setup-env) section.
 
