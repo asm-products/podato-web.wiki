@@ -2,7 +2,7 @@
 
 To run the server, execute the following command from inside the project's root folder:
 
-    sh runserver.sh
+    foreman start
 
 ## Working on code
 
